@@ -1,0 +1,6 @@
+{
+  "name": "Household Cat Vote",
+  "description": "Anonymous voting app for a household of 5 residents to vote on adopting a cat.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
